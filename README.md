@@ -4,6 +4,8 @@
 [![Zenodo](https://zenodo.org/badge/{{Zenodo ID}}.svg)](https://zenodo.org/badge/latestdoi/{{Zenodo ID}})  
 [![Gitter chat](https://badges.gitter.im/SysBioChalmers/Ecoli-GEM.svg)](https://gitter.im/SysBioChalmers)
 
+Manuscript in preparation.
+
 
 #### Description
 
@@ -33,12 +35,20 @@ The latest version of the E. coli GEM, iML1515, was taken from BiGG Models with 
 
 ### Installation
 
-{{ Be mindful of users who do not have a typical background - provide a clear overview of the required software. Also, there might be different requirements for users and collaborators. }}
+You can obtain the latest version of Ecoli-GEM in multiple ways:
+
+1) Download the model from the 'model' folder.
+2) Download the full latest release as a ZIP file (see releases)
+3) Clone the main branch of the repository, using an installation of git on your computer or server.
+
+For contributions to Ecoli-GEM, we recommend that you start an issue, or you fork the repository to start your own Git-repository and create a pull-request to share your suggestions to the model.
 
 
 ### Usage
 
-{{ Describe how to load and save the model. }}
+The model is available in 6 different formats (.json, .mat, .txt, .xlsx, xml, .yml).
+We recommend using the SBML-formatted model (.xml) together with the COBRA Toolbox.
+This toolbox is available for Matlab [COBRA Toolbox](https://github.com/opencobra/cobratoolbox) or Python [cobrapy](https://github.com/opencobra/cobrapy).
 
 
 ### Contributing
