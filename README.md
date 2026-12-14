@@ -1,7 +1,7 @@
 ## Ecoli-GEM: Genome-scale metabolic model for Escherichia coli
 
-[![Version](https://badge.fury.io/gh/SysBioChalmers/Ecoli-GEM.svg)](https://badge.fury.io/gh/sysbiochalmers/Ecoli-GEM)  
-[![Zenodo](https://zenodo.org/badge/{{Zenodo ID}}.svg)](https://zenodo.org/badge/latestdoi/{{Zenodo ID}})  
+[![Version](https://badge.fury.io/gh/SysBioChalmers/Ecoli-GEM.svg)](https://badge.fury.io/gh/sysbiochalmers/Ecoli-GEM)   
+[![Zenodo](https://zenodo.org/badge/github/928232580.svg)](https://doi.org/10.5281/zenodo.17075755)  
 [![Gitter chat](https://badges.gitter.im/SysBioChalmers/Ecoli-GEM.svg)](https://gitter.im/SysBioChalmers)
 
 
